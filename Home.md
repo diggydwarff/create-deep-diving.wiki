@@ -8,30 +8,14 @@ Deep Diving adds breathing equipment, Create-powered gas processing and underwat
 
 | Page | Covers |
 | --- | --- |
-| [Equipment and controls](Equipment.md#cylinders-masks-fins-and-swimwear) | Cylinders, masks, fins, computer, lamps, knife, guide lines and shortcuts |
-| [Diving mechanics](Diving.md) | Pressure, gas mixtures, conditions, ascent, stops and recovery |
-| [Gas workshop and recipes](Gas-Workshop.md#machines-and-filling) | Machines, ports, automation, filling and all base recipes |
-| [Maps, signs and dive logs](Exploration.md) | Depth charts, 16-map bundles, site markers, signs and recorded dives |
-| [Configuration guide](Configuration.md#where-files-live) | File locations, difficulty/pressure modes and practical examples |
-| [Complete settings reference](Config-Reference.md) | Every setting's default, allowed values, effect and interactions |
-| [Help and compatibility](Help.md) | Troubleshooting, integrations, performance, commands, upgrades and glossary |
+| [Equipment and controls](https://github.com/diggydwarff/create-deep-diving/wiki/Equipment) | Cylinders, masks, fins, computer, lamps, knife, guide lines and shortcuts |
+| [Diving mechanics](https://github.com/diggydwarff/create-deep-diving/wiki/Diving) | Pressure, gas mixtures, conditions, ascent, stops and recovery |
+| [Gas workshop and recipes](https://github.com/diggydwarff/create-deep-diving/wiki/Gas-Workshop) | Machines, ports, automation, filling and all base recipes |
+| [Maps, signs and dive logs](https://github.com/diggydwarff/create-deep-diving/wiki/Exploration) | Depth charts, 16-map bundles, site markers, signs and recorded dives |
+| [Configuration guide](https://github.com/diggydwarff/create-deep-diving/wiki/Configuration-Parameters) | File locations, difficulty/pressure modes and practical examples |
+| [Complete settings reference](https://github.com/diggydwarff/create-deep-diving/wiki/Configuration-Reference) | Every setting's default, allowed values, effect and interactions |
+| [Help and compatibility](https://github.com/diggydwarff/create-deep-diving/wiki/Help) | Troubleshooting, integrations, performance, commands, upgrades and glossary |
 
-## Installation
-
-Install matching RC1 builds on the client and server, with Java 21 and Create 6.0.x.
-
-Install matching Deep Diving builds on the client and dedicated server. Singleplayer uses the same JAR.
-
-| Requirement | Supported target |
-| --- | --- |
-| Minecraft | 1.21.1 |
-| Loader | NeoForge 21.1.219 or newer; this build was validated with 21.1.238 |
-| Java | 21 |
-| Create | 6.0.10 or a compatible later 6.0.x build; the declared range stops before 6.1 |
-| Create dependencies | Install the dependencies required by your Create distribution, including its Ponder/Flywheel components |
-| Illumination API | Version 1.0 is bundled with Deep Diving |
-
-The creative tab uses blue diving fins as its icon. Hover supported items and hold the normal Ponder key for illustrated tutorials. The **Deep Diving** Ponder chapter contains seven scenes: compressor, separator, blender, gas storage, diving equipment, charts/bundles/site markers, and the dive log.
 
 ## Your first dive
 
